@@ -5,9 +5,7 @@
 
 ## ⚡ Inicio rápido
 
-1. Descarga los dos archivos del repositorio:
-   - `Ejecuta_script.bat`
-   - `WMT_by_IAandNXZ.ps1`
+1. Descarga los archivos del repositorio:
 2. Colócalos en la **misma carpeta**
 3. Clic derecho en `Ejecuta_script.bat` → **Ejecutar como administrador**
 
