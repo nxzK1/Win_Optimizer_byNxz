@@ -1,99 +1,112 @@
-# Win_Optimize_byNxz
-# 🛠️ Herramienta de Mantenimiento y Limpieza de Windows 10/11
-
-Herramienta avanzada de **optimización, limpieza y mantenimiento de Windows**, desarrollada íntegramente en **Batch + PowerShell**, orientada a usuarios que desean mejorar el rendimiento del sistema de forma rápida y centralizada.
-
-⚙️ Incluye **18 funciones reales** de mantenimiento que actúan directamente sobre el sistema operativo.
+# 🛠️ Herramienta de Mantenimiento y Limpieza de Windows
+**WMT by IA & NXZ** — Script de mantenimiento y optimización para Windows 10/11, creado con IA bajo los prompts del usuario **nxz**.
 
 ---
 
-## ⚠️ ADVERTENCIA IMPORTANTE
+## ⚡ Inicio rápido
 
-> **Esta herramienta modifica configuraciones del sistema y elimina archivos.**  
-> Debe usarse **bajo su propia responsabilidad**.
+1. Descarga los dos archivos del repositorio:
+   - `Ejecuta_script.bat`
+   - `WMT_by_IAandNXZ.ps1`
+2. Colócalos en la **misma carpeta**
+3. Clic derecho en `Ejecuta_script.bat` → **Ejecutar como administrador**
 
-- Ejecutar **SIEMPRE como Administrador**.
-- Cerrar todos los programas antes de usar.
-- Recomendado crear un **Punto de Restauración** antes de aplicar optimizaciones.
-
----
-
-## ✅ Requisitos
-
-- Windows **10 / 11**.
-- Permisos de **Administrador**.
-- PowerShell habilitado.
-- Conexión a Internet (solo para MSRT).
+> ⚠️ El script **requiere permisos de administrador**. Sin ellos no podrá ejecutarse.
 
 ---
 
-## ▶️ Cómo ejecutar
+## 📋 Requisitos
 
-1. Descargar ambos archivo:
-   ```bat
-   WMT_Cleaner_byIAyNXZ.cmd
-   WMT_Cleaner_byIAyNXZ.ps1
+| Requisito | Detalle |
+|---|---|
+| Sistema operativo | Windows 10 o Windows 11 |
+| Permisos | Administrador |
+| PowerShell | 5.1 (incluido en Windows 10/11 por defecto) |
+| Conexión a Internet | Solo para las opciones 9 (DISM), 11 (WIM) y 18 (Antivirus) |
 
-2. Clic derecho sobre el archivo WMT_Cleaner_byIAyNXZ.cmd
+---
 
-3. Seleccionar "Ejecutar como administrador"
+## 🎯 ¿Qué hace este script?
 
-4. Seguir el menú interactivo
+Un menú interactivo con 18 opciones de mantenimiento usando exclusivamente herramientas oficiales de Microsoft. Navega con las flechas ↑↓ y confirma con ENTER.
 
-# 📘 Manual de uso
+| # | Función | Descripción |
+|---|---|---|
+| 1 | Crear Punto de Restauración | Crea un backup del sistema antes de optimizar |
+| 2 | Limpiar archivos temporales | Limpia `%temp%`, `C:\Windows\Temp` y `Prefetch` |
+| 3 | Limpiar caché de iconos | Corrige iconos corruptos o lentos (reinicia Explorer) |
+| 4 | Limpiar caché de fuentes | Evita errores visuales de tipografías |
+| 5 | Temporales Windows Update | Libera espacio de descargas obsoletas de actualizaciones |
+| 6 | Instaladores temporales | Borra `.exe` y `.msi` antiguos (>7 días) de Descargas y Temp |
+| 7 | Caché Tienda Microsoft | Limpia caché de la Microsoft Store |
+| 8 | Liberador de espacio en disco | Abre `cleanmgr` con selección manual de categorías |
+| 9 | Reparar sistema (DISM + SFC) | Repara archivos corruptos de Windows (10–30 min) |
+| 10 | Chequeo de disco (CHKDSK) | Detecta y repara errores en el disco C: |
+| 11 | Optimizar WIM | Elimina actualizaciones antiguas para liberar espacio (5–20 min) |
+| 12 | Eliminar logs antiguos | Borra registros del sistema con más de 30 días |
+| 13 | Historial y portapapeles | Limpia archivos recientes y portapapeles (privacidad) |
+| 14 | Liberar tareas inactivas | Ejecuta tareas diferidas del sistema en segundo plano |
+| 15 | Plan energía Alto rendimiento | Activa el perfil de máximo rendimiento del procesador |
+| 16 | Limpiar caché DNS | Soluciona problemas de conexión a sitios web |
+| 17 | Desfragmentar / Optimizar discos | Defrag en HDD · TRIM en SSD (detección automática) |
+| 18 | Escaneo de virus (MSRT) | Descarga y ejecuta la herramienta antivirus oficial de Microsoft |
 
-Ingresar un número del 1 al 18 para seleccionar una acción.
-Presionar S para confirmar.
-Presionar 0 para salir.
+---
 
-| #  | Función                                            |
-| -- | -------------------------------------------------- |
-| 1  | 📍 Crear punto de restauración                     |
-| 2  | 🧹 Limpiar archivos temporales (usuario + sistema) |
-| 3  | 🎨 Limpiar caché de iconos                         |
-| 4  | 📝 Limpiar caché de fuentes                        |
-| 5  | 🔄 Limpiar archivos temporales de Windows Update   |
-| 6  | 📦 Eliminar instaladores antiguos (+7 días)        |
-| 7  | 🏪 Limpiar caché de Microsoft Store                |
-| 8  | 🗑️ Liberador de espacio en disco                  |
-| 9  | 🔧 Reparación del sistema (DISM + SFC)             |
-| 10 | 💿 Chequeo y reparación de disco (CHKDSK)          |
-| 11 | 📦 Optimización de componentes WIM                 |
-| 12 | 📋 Eliminación de logs antiguos                    |
-| 13 | 🗂️ Limpieza de historial y portapapeles           |
-| 14 | 🧠 Optimización de memoria RAM                     |
-| 15 | ⚡ Activar plan de energía Alto Rendimiento         |
-| 16 | 🌐 Limpieza de caché DNS                           |
-| 17 | 🛠️ Optimización / desfragmentación de discos      |
-| 18 | 🛡️ Escaneo antivirus (Microsoft Removal Tool)     |
+## 🖥️ Cómo usar el menú
 
-# 🔐 Seguridad
+```
+↑ ↓       Navegar entre opciones
+ENTER     Seleccionar opción
+S / N     Confirmar o cancelar la ejecución
+ESC       Salir al menú principal
+```
 
-Verifica ejecución como Administrador.
-Usa herramientas nativas de Windows.
-No instala software persistente.
-No modifica el registro de forma permanente.
+Cada opción muestra una **ventana de alerta** antes de ejecutarse explicando qué hará y cuánto puede tardar. Las operaciones más delicadas piden confirmación explícita con **Sí / No**.
 
-# 🧠 Tecnologías utilizadas
+---
 
-Batch Script (.bat).
-PowerShell.
-DISM / SFC / CHKDSK.
-CleanMgr / Defrag.
-Microsoft Removal Tool (MSRT).
+## ⚠️ Antes de usar
 
-# 📄 Licencia
+- **Guarda** todos tus documentos y trabajos abiertos antes de comenzar
+- Se recomienda empezar siempre por la **opción 1** (Punto de Restauración) como medida de seguridad
+- Las opciones 3 y 4 reinician el Explorador de Windows momentáneamente — el escritorio parpadeará y se restaurará solo
+- Las opciones 9, 10, 11 y 18 pueden tardar entre 10 minutos y 1 hora dependiendo del equipo
+- La opción 6 elimina `.exe` y `.msi` de tu carpeta **Descargas** — mueve los que quieras conservar antes de ejecutarla
 
-Este proyecto se distribuye bajo la licencia MIT.
-El software se proporciona “tal cual”, sin garantía de ningún tipo.
+---
 
-# 👤 Autor
+## 🔧 Solución de problemas
 
-Desarrollado y corregido bajo prompts de NXZ.
-Creado con asistencia de IA.
+**La ventana se cierra inmediatamente al abrir**
+> Verifica que el archivo `.ps1` esté guardado con codificación **UTF-8 BOM**. En VS Code: esquina inferior derecha → click en la codificación → "Save with encoding" → `UTF-8 with BOM`. En Notepad++: menú Codificación → `UTF-8 con BOM`.
 
-# ⭐ Recomendaciones finales
+**"No se puede ejecutar scripts en este sistema"**
+> PowerShell tiene restricciones de ejecución. El `.bat` las omite automáticamente con `-ExecutionPolicy Bypass`. Si ejecutas el `.ps1` directamente, abre PowerShell como administrador y ejecuta:
+> ```powershell
+> Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
+> ```
 
-Ejecutar primero la opción [1] Punto de Restauración.
-No ejecutar múltiples opciones simultáneamente.
-Ideal para mantenimiento periódico (mensual).
+**"Debe ejecutarse como ADMINISTRADOR"**
+> Clic derecho en `Ejecuta_script.bat` → **Ejecutar como administrador**. No hagas doble clic normal.
+
+**Algunos archivos temporales no se borraron**
+> Los archivos marcados como 🔒 *En uso* están siendo usados activamente por Windows o alguna aplicación. Es comportamiento normal — se liberarán al reiniciar el equipo.
+
+---
+
+## 📁 Estructura del repositorio
+
+```
+📦 repositorio
+ ├── Ejecuta_script.bat       ← Punto de entrada, ejecutar este archivo
+ ├── WMT_by_IAandNXZ.ps1      ← Script principal con toda la lógica
+ ├── LICENSE
+ └── README.md
+```
+
+---
+
+## 📄 Licencia
+
+Uso personal libre. Creado con fines de mantenimiento doméstico y educativo.
